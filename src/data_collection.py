@@ -90,7 +90,7 @@ def extract_video_metadata(playlist_id: str, max_results: int) -> pd.DataFrame:
 
 if __name__ == "__main__":
     # Example target: Marques Brownlee (MKBHD) channel ID
-    TARGET_CHANNEL_ID = "UCBJycsmduvYEL83R_U4JriQ" 
+    TARGET_CHANNEL_ID = "UCes1EvRjcKU4sY_UEavndBw" 
     MAX_VIDEOS = 250
     
     uploads_id = fetch_channel_uploads_id(TARGET_CHANNEL_ID)
